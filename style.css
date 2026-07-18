@@ -1505,9 +1505,29 @@ elevenlabs-convai:hover {
     .number-item { padding: 0; }
     .number-item:not(:last-child)::after { display: none; }
     
-    .testimonials { padding: 5rem 2rem; }
+    .testimonials { padding: 5rem 0; }
+    .testimonials-header { padding: 0 2rem; margin-bottom: 2rem; }
     .testimonials-heading { font-size: clamp(2.5rem, 8vw, 3.5rem); }
-    .testimonial-card { width: 280px; padding: 2rem; }
+    
+    .testimonial-track {
+        animation: none !important;
+        width: 100vw;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scroll-snap-type: x mandatory;
+        padding: 1rem 2rem 3rem 2rem;
+        gap: 1.5rem;
+        -webkit-overflow-scrolling: touch;
+    }
+    .testimonial-track::-webkit-scrollbar {
+        display: none;
+    }
+    
+    .testimonial-card { 
+        width: 280px; 
+        padding: 2rem; 
+        scroll-snap-align: center;
+    }
     .testimonial-quote { font-size: 1rem; }
     
     .ceo-quote { padding: 5rem 2rem; }
