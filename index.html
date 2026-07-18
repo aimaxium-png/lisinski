@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lisinki Law Firm | Protection & Humanitarian Defense</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Iconify Icons -->
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    
+    <!-- Base Stylesheet -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- Custom Luxury Cursor -->
+    <div id="cursor" class="custom-cursor"></div>
+    <div id="cursor-ring" class="custom-cursor-ring"></div>
+
+    <!-- Atmospheric Museum Background -->
+    <div class="atmospheric-bg">
+        <div class="atmospheric-texture"></div>
+        <div class="glow-circle glow-circle-1"></div>
+        <div class="glow-circle glow-circle-2"></div>
+        <div class="lighting-sweep"></div>
+        <div class="particle-container" id="particle-container"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header>
+        <a href="#" class="logo">
+            <span>Lisinki</span> Law
+        </a>
+        <nav>
+            <a href="#hero" class="active">Home</a>
+            <a href="#about">The Defense</a>
+            <a href="#services">Pathways</a>
+            <a href="#consultation">Consultation</a>
+        </nav>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-grid">
+                
+                <!-- Left Content -->
+                <div class="hero-content" id="hero-content">
+                    <h1 class="hero-title" id="hero-title">
+                        <span>We <span class="text-white" style="display: inline; opacity: 1; transform: none; transition: none;">Unite</span></span>
+                        <span class="highlight">Families</span>
+                    </h1>
+                    
+                    <div class="hero-author-wrap" id="hero-author-wrap">
+                        <span class="author-dash">—</span>
+                        <span class="author-name">Angel Lisinski</span>
+                    </div>
+                    <p class="hero-subtitle">
+                        America's leading humanitarian immigration law firm helping families stay together.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#consultation" class="btn-gold">Book Consultation</a>
+                        <a href="#story" class="btn-story">
+                            Watch Our Story
+                            <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Right Visual (The 3D Statue Masterpiece) -->
+                <div class="hero-visual">
+                    <div class="statue-container" id="statue-container">
+                        <!-- Background glow layers to simulate volumetric light -->
+                        <div class="statue-backlight"></div>
+                        
+                        <!-- High Quality Transparent Lady Justice Statue -->
+                        <img src="./law-removebg-preview_imgupscaler.ai_Beta_2K.png" alt="Lady Justice" class="statue-img" id="statue-img">
+                        
+                        <!-- Glass reflection overlay for premium bronze texture depth -->
+                        <div class="glass-reflection"></div>
+                    </div>
+                </div>
+
+                <!-- Mobile Only Signature Block -->
+                <div class="mobile-hero-signature">
+                    <span class="signature-name">Lisinki</span>
+                    <span class="signature-title">Founding Attorney & CEO</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Golden Light Divider -->
+        <div class="section-divider"></div>
+
+        <!-- About / Mission Section -->
+        <section id="about" class="about">
+            <div class="about-grid">
+                
+                <!-- Left — CEO Portrait (editorial, massive) -->
+                <div class="about-image-wrap reveal">
+                    <div class="about-image-accent"></div>
+                    <img 
+                        src="./lady-2_imgupscaler.ai_Beta_2K.jpg" 
+                        alt="CEO of Lisinki Law Firm" 
+                        class="about-image"
+                        loading="lazy"
+                    >
+                </div>
+
+                <!-- Right — Mission Content (poetic, broken lines) -->
+                <div class="about-content">
+                    <span class="about-label reveal">Our Mission</span>
+                    <h2 class="about-heading reveal reveal-delay-1">
+                        The <span>Defense</span><br>You Deserve
+                    </h2>
+                    
+                    <div class="mission-lines reveal reveal-delay-2">
+                        <p>We defend families.</p>
+                        <p>We restore hope.</p>
+                        <p>We protect futures.</p>
+                        <p>We never stop fighting.</p>
+                    </div>
+
+                    <div class="about-signature reveal reveal-delay-3">
+                        <span class="signature-name">Lisinki</span>
+                        <span class="signature-title">Founding Attorney & CEO</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Golden Light Divider -->
+        <div class="section-divider"></div>
+
+        <!-- Services Section — Cinematic Panels -->
+        <section id="services" class="services">
+            <div class="services-header reveal">
+                <span class="services-label">Protection Pathways</span>
+                <h2 class="services-heading">Your <span>Pathway</span></h2>
+            </div>
+
+            <!-- Panel 1 — VAWA -->
+            <div class="service-panel reveal">
+                <div class="panel-content">
+                    <span class="panel-number">01</span>
+                    <span class="panel-tag">Violence Against Women Act</span>
+                    <h3 class="panel-title">VAWA Protection</h3>
+                    <p class="panel-desc">For survivors of domestic abuse. We help you petition for status independently — restoring your autonomy and safety.</p>
+                    <div class="panel-gold-line"></div>
+                    <a href="#consultation" class="panel-arrow">
+                        Learn More <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                    </a>
+                </div>
+                <div class="panel-image">
+                    <img src="./Women-Act.webp" alt="VAWA Protection" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Panel 2 — T-Visa (reversed layout) -->
+            <div class="service-panel reversed reveal">
+                <div class="panel-content">
+                    <span class="panel-number">02</span>
+                    <span class="panel-tag">Exploitation Relief</span>
+                    <h3 class="panel-title">T-Visa Relief</h3>
+                    <p class="panel-desc">Dedicated advocacy for victims of trafficking. We provide comprehensive protection to transition you from trauma to stability.</p>
+                    <div class="panel-gold-line"></div>
+                    <a href="#consultation" class="panel-arrow">
+                        Learn More <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                    </a>
+                </div>
+                <div class="panel-image">
+                    <img src="./T-Visa.webp" alt="T-Visa Relief" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Panel 3 — Asylum -->
+            <div class="service-panel reveal">
+                <div class="panel-content">
+                    <span class="panel-number">03</span>
+                    <span class="panel-tag">Humanitarian Asylum</span>
+                    <h3 class="panel-title">Asylum Defense</h3>
+                    <p class="panel-desc">When your life depends on it. We build ironclad asylum cases for individuals fleeing persecution and violence.</p>
+                    <div class="panel-gold-line"></div>
+                    <a href="#consultation" class="panel-arrow">
+                        Learn More <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                    </a>
+                </div>
+                <div class="panel-image">
+                    <img src="./Asylum.webp" alt="Asylum Defense" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Panel 4 — Family Reunification (reversed) -->
+            <div class="service-panel reversed reveal">
+                <div class="panel-content">
+                    <span class="panel-number">04</span>
+                    <span class="panel-tag">Family Reunification</span>
+                    <h3 class="panel-title">Family Petitions</h3>
+                    <p class="panel-desc">Keeping families together is sacred. We navigate the complex visa and petition process so your family stays whole.</p>
+                    <div class="panel-gold-line"></div>
+                    <a href="#consultation" class="panel-arrow">
+                        Learn More <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                    </a>
+                </div>
+                <div class="panel-image">
+                    <img src="./Family.webp" alt="Family Petitions" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Golden Light Divider -->
+        <div class="section-divider"></div>
+
+        <!-- Numbers / Stats Section -->
+        <section class="numbers">
+            <div class="numbers-grid">
+                <div class="number-item reveal">
+                    <div class="number-value">15+</div>
+                    <div class="number-label">Years</div>
+                </div>
+                <div class="number-item reveal reveal-delay-1">
+                    <div class="number-value">50,000+</div>
+                    <div class="number-label">Lives Changed</div>
+                </div>
+                <div class="number-item reveal reveal-delay-2">
+                    <div class="number-value">Nationwide</div>
+                    <div class="number-label">Representation</div>
+                </div>
+                <div class="number-item reveal reveal-delay-3">
+                    <div class="number-value">24/7</div>
+                    <div class="number-label">Support</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Golden Light Divider -->
+        <div class="section-divider"></div>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <div class="testimonials-header reveal">
+                <h2 class="testimonials-heading">Their <span>Stories</span></h2>
+            </div>
+
+            <!-- Infinite Carousel -->
+            <div class="testimonial-track">
+                <!-- Card 1 -->
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"They stood by me when I had no one. They gave me my life back."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar"><img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Maria G."></div>
+                        <div>
+                            <div class="testimonial-name">Maria G.</div>
+                            <div class="testimonial-result">VAWA — Permanent Residency</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"They were more than lawyers. They were protectors. My children are safe now."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar"><img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Elena V."></div>
+                        <div>
+                            <div class="testimonial-name">Elena V.</div>
+                            <div class="testimonial-result">Asylum — Full Protection</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"After four years apart, my family is finally whole again."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar"><img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Julian R."></div>
+                        <div>
+                            <div class="testimonial-name">Julian R.</div>
+                            <div class="testimonial-result">Family Reunification — Approved</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"I walked in afraid. I walked out with hope. That's what they do."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar"><img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Sofia M."></div>
+                        <div>
+                            <div class="testimonial-name">Sofia M.</div>
+                            <div class="testimonial-result">T-Visa — Protection Granted</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Duplicates for seamless infinite loop -->
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"They stood by me when I had no one. They gave me my life back."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar"><img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Maria G."></div>
+                        <div>
+                            <div class="testimonial-name">Maria G.</div>
+                            <div class="testimonial-result">VAWA — Permanent Residency</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"They were more than lawyers. They were protectors. My children are safe now."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar"><img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Elena V."></div>
+                        <div>
+                            <div class="testimonial-name">Elena V.</div>
+                            <div class="testimonial-result">Asylum — Full Protection</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"After four years apart, my family is finally whole again."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar"><img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Julian R."></div>
+                        <div>
+                            <div class="testimonial-name">Julian R.</div>
+                            <div class="testimonial-result">Family Reunification — Approved</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"I walked in afraid. I walked out with hope. That's what they do."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar"><img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Sofia M."></div>
+                        <div>
+                            <div class="testimonial-name">Sofia M.</div>
+                            <div class="testimonial-result">T-Visa — Protection Granted</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Golden Light Divider -->
+        <div class="section-divider"></div>
+
+        <!-- CEO Editorial Quote Section -->
+        <section class="ceo-quote">
+            <div class="ceo-quote-grid">
+                <!-- Large CEO Portrait -->
+                <div class="ceo-portrait-wrap reveal">
+                    <img src="./Lady.png" alt="CEO of Lisinki Law Firm" class="ceo-portrait" loading="lazy">
+                </div>
+
+                <!-- Quote Content -->
+                <div class="ceo-quote-content reveal reveal-delay-1">
+                    <div class="ceo-quote-mark">"</div>
+                    <p class="ceo-quote-text">Every family deserves someone willing to fight for them.</p>
+                    <div class="ceo-quote-attribution">
+                        <span class="ceo-quote-name">Lisinki</span>
+                        <span class="ceo-quote-role">Founding Attorney & CEO</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Golden Light Divider -->
+        <div class="section-divider"></div>
+
+        <!-- Consultation Form Section -->
+        <section id="consultation" class="consultation">
+            <div class="consultation-grid">
+                
+                <!-- Left: Form -->
+                <div class="consultation-form-wrap reveal">
+                    <h2 class="consultation-heading">Secure Your <span>Future</span></h2>
+                    
+                    <form class="consultation-form">
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label>Full Name</label>
+                                <input type="text" placeholder="John Doe">
+                            </div>
+                            <div class="form-field">
+                                <label>Email Address</label>
+                                <input type="email" placeholder="john@example.com">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label>Phone</label>
+                                <input type="tel" placeholder="(555) 000-0000">
+                            </div>
+                            <div class="form-field">
+                                <label>Protection Pathway</label>
+                                <select>
+                                    <option>Select Case Type</option>
+                                    <option>VAWA Protection</option>
+                                    <option>Asylum Defense</option>
+                                    <option>Family Reunification</option>
+                                    <option>T-Visa Relief</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-field">
+                            <label>Case Details (Optional)</label>
+                            <textarea placeholder="Briefly describe your situation..."></textarea>
+                        </div>
+                        
+                        <div>
+                            <button type="button" class="btn-gold">Request Consultation</button>
+                        </div>
+                    </form>
+
+                    <div class="trust-badges">
+                        <div class="trust-badge">
+                            <iconify-icon icon="lucide:check-circle"></iconify-icon>
+                            <span>Free Evaluation</span>
+                        </div>
+                        <div class="trust-badge">
+                            <iconify-icon icon="lucide:lock"></iconify-icon>
+                            <span>Fully Confidential</span>
+                        </div>
+                        <div class="trust-badge">
+                            <iconify-icon icon="lucide:phone"></iconify-icon>
+                            <span>24/7 Priority Support</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Glass Sidebar -->
+                <aside class="consultation-sidebar reveal reveal-delay-2">
+                    <div class="sidebar-card">
+                        <h3 class="sidebar-card-title">Case Assessment</h3>
+                        
+                        <div class="sidebar-info">
+                            <div class="sidebar-info-item">
+                                <span class="sidebar-info-label">Location</span>
+                                <span>Pending Selection</span>
+                            </div>
+                            <div class="sidebar-info-item">
+                                <span class="sidebar-info-label">Urgency</span>
+                                <span>Routine</span>
+                            </div>
+                        </div>
+                        
+                        <p class="sidebar-note">
+                            "Our assessment tool provides a preliminary view. Final legal strategy requires a full attorney review."
+                        </p>
+                        
+                        <button type="button" class="btn-gold" style="opacity: 0.4; cursor: not-allowed; width: 100%; text-align: center;">Continue Evaluation</button>
+                    </div>
+                </aside>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Museum Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            
+            <div class="footer-top">
+                <!-- Brand Col -->
+                <div class="footer-brand reveal">
+                    <a href="#" class="footer-logo">
+                        <span>Lisinki</span> Law
+                    </a>
+                    <p class="footer-tagline">
+                        America's leading humanitarian immigration law firm dedicated to the defense of families and the restoration of dignity.
+                    </p>
+                </div>
+                
+                <!-- Nav Col 1 -->
+                <div class="reveal reveal-delay-1">
+                    <h4 class="footer-col-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">The Defense</a></li>
+                        <li><a href="#services">Pathways</a></li>
+                        <li><a href="#consultation">Consultation</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Col -->
+                <div class="reveal reveal-delay-2">
+                    <h4 class="footer-col-title">Contact</h4>
+                    <div class="footer-links" style="gap: 1.5rem;">
+                        <span class="footer-contact-item" style="line-height: 1.6;">
+                            <strong style="color: var(--gold-primary); display: block; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.2em; opacity: 0.8; margin-bottom: 0.2rem;">Phone</strong>
+                            (800) 259-5555
+                        </span>
+                        <span class="footer-contact-item" style="line-height: 1.6;">
+                            <strong style="color: var(--gold-primary); display: block; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.2em; opacity: 0.8; margin-bottom: 0.2rem;">Active Cases</strong>
+                            clientsupport@lisinskifirm.com
+                        </span>
+                        <span class="footer-contact-item" style="line-height: 1.6;">
+                            <strong style="color: var(--gold-primary); display: block; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.2em; opacity: 0.8; margin-bottom: 0.2rem;">Inquiries</strong>
+                            info@lisinskifirm.com
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gold Divider -->
+            <div class="footer-divider reveal reveal-delay-3"></div>
+
+            <!-- Bottom Bar -->
+            <div class="footer-bottom reveal reveal-delay-4">
+                <div class="footer-copyright">
+                    © MMVIII - MMXXVI Lisinki Law Group
+                </div>
+                
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/abogada.angel/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><iconify-icon icon="mdi:instagram"></iconify-icon></a>
+                    <a href="https://www.linkedin.com/company/lisinski-law-firm/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><iconify-icon icon="mdi:linkedin"></iconify-icon></a>
+                    <a href="https://www.facebook.com/abogadaangel/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><iconify-icon icon="mdi:facebook"></iconify-icon></a>
+                </div>
+                
+                <div class="footer-bottom-right">
+                    Defending Human Rights Nationwide
+                </div>
+            </div>
+            
+        </div>
+    </footer>
+    <!-- ElevenLabs ConvAI Widget -->
+    <elevenlabs-convai agent-id="agent_5501kxtedyt2e72t1hb9e8tcebd2"></elevenlabs-convai>
+    <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+
+    <!-- Client Script -->
+    <script src="./script.js"></script>
+</body>
+</html>
